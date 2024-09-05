@@ -18,5 +18,7 @@ Reference: [CodingWithRus](https://www.youtube.com/@CodingWithRus/featured)
   * Can procedurally generate objects on the grid
   * Can control the amount of random object that will spawn
   * Added color to make it more visually appealing 
+
+Low object spawn
 ![PG 3](https://github.com/user-attachments/assets/13620fe0-40e3-4fdf-8147-5358ffbaf767)
 
