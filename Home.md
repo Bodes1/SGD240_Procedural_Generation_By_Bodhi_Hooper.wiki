@@ -22,3 +22,5 @@ Reference: [CodingWithRus](https://www.youtube.com/@CodingWithRus/featured)
 Low object spawn
 ![PG 3](https://github.com/user-attachments/assets/13620fe0-40e3-4fdf-8147-5358ffbaf767)
 
+High object spawn
+![PG 3-1](https://github.com/user-attachments/assets/441e6152-04a3-49b8-a959-f7e50a52dfab)
