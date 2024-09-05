@@ -14,5 +14,9 @@ Reference: [CodingWithRus](https://www.youtube.com/@CodingWithRus/featured)
   * Can control how much the noise can effect the grid
 ![PG 2](https://github.com/user-attachments/assets/5658c2f4-404a-47a1-a46d-ed1d8578331e)
 ## Run 3
-* Added
+* Added a list to track cube positions in the grid
+  * Can procedurally generate objects on the grid
+  * Can control the amount of random object that will spawn
+  * Added color to make it more visually appealing 
+![PG 3](https://github.com/user-attachments/assets/13620fe0-40e3-4fdf-8147-5358ffbaf767)
 
