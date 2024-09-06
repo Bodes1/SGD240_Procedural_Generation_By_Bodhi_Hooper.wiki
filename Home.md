@@ -24,3 +24,4 @@ Low object spawn
 
 High object spawn
 ![PG 3-1](https://github.com/user-attachments/assets/441e6152-04a3-49b8-a959-f7e50a52dfab)
+# Problems 
