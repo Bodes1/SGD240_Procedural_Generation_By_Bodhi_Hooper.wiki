@@ -27,3 +27,4 @@ High object spawn
 # Problems 1
 * Had to change game engines part ways through, which wasted time
 * The grid has no randomness in its generation, always set to a certain pattern depending on the size
+* The grid has a set size limit, cant add more terrain when its running
