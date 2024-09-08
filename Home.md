@@ -28,3 +28,8 @@ High object spawn
 * Had to change game engines part ways through, which wasted time
 * The grid has no randomness in its generation, always set to a certain pattern depending on the size
 * The grid has a set size limit, cant add more terrain when its running
+
+# Sprint 2 (Week 8 & 9)
+## Run 4
+* The terrain will follow the player and generate more ground
+  * Can
