@@ -17,11 +17,13 @@ Reference: [CodingWithRus](https://www.youtube.com/@CodingWithRus/featured)
 * Added a list to track cube positions in the grid
   * Can procedurally generate objects on the grid
   * Can control the amount of random object that will spawn
-  * Added color to make it more visually appealing 
+  * Added color to make it more visually appealing
 
 Low object spawn
 ![PG 3](https://github.com/user-attachments/assets/13620fe0-40e3-4fdf-8147-5358ffbaf767)
 
 High object spawn
 ![PG 3-1](https://github.com/user-attachments/assets/441e6152-04a3-49b8-a959-f7e50a52dfab)
-# Problems 
+# Problems 1
+* Had to change game engines part ways through, which wasted time
+* The grid has no randomness in its generation, always set to a certain pattern depending on the size
