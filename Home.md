@@ -41,6 +41,7 @@ High object spawn
 ## Run 5
 * Add meshes into the procedural generation
   * Used 2 triangles to make a quad
+  * Use arrays to track and store the information's of these quads
 ![PG 5](https://github.com/user-attachments/assets/5eae02d7-9577-4008-a1c1-78a21eb67a0e)
 
 ## Run 6
