@@ -45,3 +45,11 @@ High object spawn
 ![PG 5](https://github.com/user-attachments/assets/5eae02d7-9577-4008-a1c1-78a21eb67a0e)
 
 ## Run 6
+* Made simple node generation system
+  * Use for generation of resources and/or structures
+  
+![PG 6](https://github.com/user-attachments/assets/48efd17c-1b7e-420d-96ca-5a70be8d35ea)
+![PG 6-1](https://github.com/user-attachments/assets/35687f55-f9e1-4c6b-a325-9f426a5bbd11)
+![PG 6-2](https://github.com/user-attachments/assets/99005e3d-8803-431b-b17a-f9f0b78e1f14)
+
+## Run 7
