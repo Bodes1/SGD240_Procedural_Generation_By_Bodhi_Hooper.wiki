@@ -68,6 +68,7 @@ High object spawn
   * Currently generates a simple piece of land
   * Cubes are more accurately placed
   * Need to make land more diverse, maybe make cubes are certain levels have different environments
+  * Land is always the same on each generation
 ![PG 7](https://github.com/user-attachments/assets/1f06e4a6-0b1a-4a5e-b6dc-b447e77dfec8)
 
 
