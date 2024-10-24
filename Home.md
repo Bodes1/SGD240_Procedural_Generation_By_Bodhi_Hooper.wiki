@@ -62,3 +62,12 @@ High object spawn
 * Second Attempt at generating objects outside of start area
   * Stopped objects from spawning over time however they now spawn when even new areas are created
 ![2024-10-2417-51-01-ezgif com-optimize](https://github.com/user-attachments/assets/1ecc2c0e-0ec4-4892-a234-bc0fb0d172e9)
+
+## Run 8
+* Instead of trying to make objects spawn correctly, I'm instead going to fix/redo the procedural generation.
+  * Currently generates a simple piece of land
+  * Cubes are more accurately placed
+  * Need to make land more diverse, maybe make cubes are certain levels have different environments
+![PG 7](https://github.com/user-attachments/assets/1f06e4a6-0b1a-4a5e-b6dc-b447e77dfec8)
+
+
