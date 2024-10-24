@@ -58,3 +58,7 @@ High object spawn
 * First attempt at generating objects outside of start area
   * Objects spawn overtime instead of being instance, need to fix that
 ![2024-10-2412-29-36-ezgif com-optimize](https://github.com/user-attachments/assets/f4ba7b31-adfc-4599-a907-066ffee898f5)
+
+* Second Attempt at generating objects outside of start area
+  * Stopped objects from spawning over time however they now spawn when even new areas are created
+![2024-10-2417-51-01-ezgif com-optimize](https://github.com/user-attachments/assets/1ecc2c0e-0ec4-4892-a234-bc0fb0d172e9)
