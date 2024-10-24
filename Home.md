@@ -53,4 +53,8 @@ High object spawn
 ![PG 6-1](https://github.com/user-attachments/assets/35687f55-f9e1-4c6b-a325-9f426a5bbd11)
 ![PG 6-2](https://github.com/user-attachments/assets/99005e3d-8803-431b-b17a-f9f0b78e1f14)
 
+# Sprint 2 (Week 10 & 11)
 ## Run 7
+* First attempt at generating objects outside of start area
+  * Objects spawn overtime instead of being instance, need to fix that
+![2024-10-2412-29-36-ezgif com-optimize](https://github.com/user-attachments/assets/f4ba7b31-adfc-4599-a907-066ffee898f5)
