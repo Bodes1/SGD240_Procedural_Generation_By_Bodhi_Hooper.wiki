@@ -99,6 +99,7 @@ High object spawn
 # Sprint 4 (Week 12 & 13)
 ## Run 11
 * Added random objects 'trees' to the world generation, just used the code in the old procedural generation.
+* Using the height threshold that tells if the cubes generated are 'water', 'grass' or 'stone' to only spawn in the 'grass' threshold
 ![PG 14](https://github.com/user-attachments/assets/32200d0a-b53e-4464-9adc-caed43a0455f)
 
 ## Run 12
