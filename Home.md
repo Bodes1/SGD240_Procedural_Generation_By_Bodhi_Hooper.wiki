@@ -89,3 +89,9 @@ High object spawn
 * Attempt three
   * I manage to fix the water issue by changing how the world was generated. To explain I have 2 variables one called 'worldHeight' and another called 'terrainHeight', 'worldHeight' controls the limit of how high the world can be while 'terrainHeight' stores the Perlin Noise values and originally i used the Perlin Noise to control the water levels. Now im using the 'worldHeight' to place where the water should be regardless of the Perlin Noise.
 ![PG 12](https://github.com/user-attachments/assets/764677e6-ab1e-4b85-ac60-8563788e8b8b)
+
+## Run 10
+* Added a randomizer or 'seed' to the procedural generation, this is done by adding a random range on start up and then getting the random numbers and inserting them into the Perlin Noise, Making it randomize
+![PG 13-1](https://github.com/user-attachments/assets/92cde7ce-3ec5-47be-9a3d-485af5fcaaaf)
+![PG 13-2](https://github.com/user-attachments/assets/85a15bad-f479-4d98-b841-34ea33fd764f)
+![PG 13-3](https://github.com/user-attachments/assets/96439379-1ae6-429c-a478-e6f3a2762da7)
