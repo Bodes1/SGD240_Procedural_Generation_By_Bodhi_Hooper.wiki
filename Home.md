@@ -67,8 +67,10 @@ High object spawn
 * Instead of trying to make objects spawn correctly, I'm instead going to fix/redo the procedural generation.
   * Currently generates a simple piece of land
   * Cubes are more accurately placed
+* Problems:
   * Need to make land more diverse, maybe make cubes are certain levels have different environments
   * Land is always the same on each generation
+  * Due to how the land is generated, the more cubes there is the more processing power it takes. Need to opitmize the generation so any cubes you cant see (underground) don't render
 ![PG 7](https://github.com/user-attachments/assets/1f06e4a6-0b1a-4a5e-b6dc-b447e77dfec8)
 
 
