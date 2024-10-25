@@ -73,4 +73,7 @@ High object spawn
   * Due to how the land is generated, the more cubes there is the more processing power it takes. Need to opitmize the generation so any cubes you cant see (underground) don't render
 ![PG 7](https://github.com/user-attachments/assets/1f06e4a6-0b1a-4a5e-b6dc-b447e77dfec8)
 
+## Run 9
+* Added Environmental variation related to the height placement of the cubes, 'water' being the lowest, 'grass' in the middle and 'stone' at the top
+![PG 9](https://github.com/user-attachments/assets/1e80d943-320d-4da7-8270-4699e9318296)
 
