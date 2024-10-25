@@ -86,3 +86,6 @@ High object spawn
   * The water is sticking out of the ground less, however the inside is completely hollow. Will try to fix it but if it does not work ill leave it
 ![PG 11](https://github.com/user-attachments/assets/61351ced-3060-4baf-b42c-8981c508daf0)
 
+* Attempt three
+  * I manage to fix the water issue by changing how the world was generated. For example I have 2 variables one called 'worldHeight' and another called 'terrainHeight', 'worldHeight' controls the limit of how high the world can be while 'terrainHeight' stores the Perlin Noise values and originally i used the Perlin Noise to control the water levels. Now im using the 'worldHeight' to place where the water should be regardless of the Perlin Noise.
+![PG 12](https://github.com/user-attachments/assets/764677e6-ab1e-4b85-ac60-8563788e8b8b)
