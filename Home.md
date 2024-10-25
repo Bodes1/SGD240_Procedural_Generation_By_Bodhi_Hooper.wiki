@@ -82,4 +82,7 @@ High object spawn
   * Got the water to flatten out however it somehow caused it to rise, will need to figure out why
 ![PG 10](https://github.com/user-attachments/assets/5512b599-8349-49b3-9a4e-1bc27789db4a)
 
+* Attempt two on fixing 'water'
+  * The water is sticking out of the ground less, however the inside is completely hollow. Will try to fix it but if it does not work ill leave it
+![PG 11](https://github.com/user-attachments/assets/61351ced-3060-4baf-b42c-8981c508daf0)
 
