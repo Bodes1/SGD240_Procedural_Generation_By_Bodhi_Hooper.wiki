@@ -75,5 +75,6 @@ High object spawn
 
 ## Run 9
 * Added Environmental variation related to the height placement of the cubes, 'water' being the lowest, 'grass' in the middle and 'stone' at the top
+* New problem, the water level is not flat. Need to fix this, maybe by making it so the first layer of 'water' is the only one?
 ![PG 9](https://github.com/user-attachments/assets/1e80d943-320d-4da7-8270-4699e9318296)
 
