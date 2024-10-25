@@ -78,3 +78,8 @@ High object spawn
 * New problem, the water level is not flat. Need to fix this, maybe by making it so the first layer of 'water' is the only one?
 ![PG 9](https://github.com/user-attachments/assets/1e80d943-320d-4da7-8270-4699e9318296)
 
+* Attempt one on fixing 'water'
+  * Got the water to flatten out however it somehow caused it to rise, will need to figure out why
+![PG 10](https://github.com/user-attachments/assets/5512b599-8349-49b3-9a4e-1bc27789db4a)
+
+
