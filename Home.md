@@ -115,3 +115,6 @@ High object spawn
 
 ![PG 16-1](https://github.com/user-attachments/assets/433c018c-7e90-491d-a0d0-74e61dccff7a)
 ![PG 16-2](https://github.com/user-attachments/assets/4042a14c-0120-49a6-9e71-2818881e3319)
+
+* Changing the Int16 to Int32 worked, however still having problems with getting the chunks to connect.
+![PG 17](https://github.com/user-attachments/assets/799b9634-ad16-4367-80c6-104bb1526a60)
