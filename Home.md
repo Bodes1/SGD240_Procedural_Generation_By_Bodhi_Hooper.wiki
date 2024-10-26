@@ -111,6 +111,7 @@ High object spawn
 * Two main problems were encounter so far:
   * One, there are too many vertices for the Int16 to handle, However switching to Int32 should be able to solve the problem.
   * Two, Chunks are separated for some reason, will need to look at chunk positioning and cube placement to see the problem.
+* Also need to add color again, Need to make dedicated materials for the color to work.
 
 ![PG 16-1](https://github.com/user-attachments/assets/433c018c-7e90-491d-a0d0-74e61dccff7a)
 ![PG 16-2](https://github.com/user-attachments/assets/4042a14c-0120-49a6-9e71-2818881e3319)
