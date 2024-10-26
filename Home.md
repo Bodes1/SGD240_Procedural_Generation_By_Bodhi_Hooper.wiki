@@ -106,3 +106,11 @@ High object spawn
 * Going to now try and optimize the procedural generation, currently the generation happens by spawning every single cube, even to cubes you cant see, which uses a lot of recourses. I'm going to try and do something similar to Minecraft where each 'chunk' is its own mesh to lighten the load.
 
 ![PG 15](https://github.com/user-attachments/assets/08515f8d-1ab5-4fad-a2fe-df7b5bfa05d5)
+
+* Using a List to hold each chunk and making temporary cubes to get the position and mesh which is then added to the list, after all cubes in a chunk are loaded, is then combined into a single mesh and moves onto a new chunk
+* Two main problems were encounter so far:
+  * One, there are too many vertices for the Int16 to handle, However switching to Int32 should be able to solve the problem.
+  * Two, Chunks are separated for some reason, will need to look at chunk positioning and cube placement to see the problem.
+
+![PG 16-1](https://github.com/user-attachments/assets/433c018c-7e90-491d-a0d0-74e61dccff7a)
+![PG 16-2](https://github.com/user-attachments/assets/4042a14c-0120-49a6-9e71-2818881e3319)
