@@ -103,6 +103,6 @@ High object spawn
 ![PG 14](https://github.com/user-attachments/assets/32200d0a-b53e-4464-9adc-caed43a0455f)
 
 ## Run 12
-* Going to now try and optimize the procedural generation, currently the generation happens by spawning every single cube which uses a lot of recourses. I'm going to try and do something similar to Minecraft where each 'chunk' is its own mesh to lighten the load.
+* Going to now try and optimize the procedural generation, currently the generation happens by spawning every single cube, even to cubes you cant see, which uses a lot of recourses. I'm going to try and do something similar to Minecraft where each 'chunk' is its own mesh to lighten the load.
 
 ![PG 15](https://github.com/user-attachments/assets/08515f8d-1ab5-4fad-a2fe-df7b5bfa05d5)
