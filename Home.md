@@ -118,3 +118,8 @@ High object spawn
 
 * Changing the Int16 to Int32 worked, however still having problems with getting the chunks to connect.
 ![PG 17](https://github.com/user-attachments/assets/799b9634-ad16-4367-80c6-104bb1526a60)
+
+## Run 13
+* Stopping with the chunks not working, going to try and add color to the chunks. Due to the old way I did it, which was coloring each cube, I need to find a way to color certain part of the mesh.
+* Ive made a material of each color I need and put them through the editor, then just replace the code that sets the color to set the material and make it so it'll actually render the color however first problem that came up was turning the whole generation to one color.
+![PG 19](https://github.com/user-attachments/assets/a2f87a97-71ef-4447-a08b-b83166c9ac7a)
