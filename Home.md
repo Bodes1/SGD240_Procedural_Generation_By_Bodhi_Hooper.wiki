@@ -125,7 +125,7 @@ High object spawn
 ![PG 19](https://github.com/user-attachments/assets/a2f87a97-71ef-4447-a08b-b83166c9ac7a)
 
 * In the code I accidentally put the color material in the chunk building faze of the code instead of the of the cube building faze causing the whole chunk to be one color, also need to make a list of the color. This makes it so in each chunk there are sub-chunks for each color/material.
-* Also somehow this fixed the issue of the chunks being separate, really not sure how.
+* Also somehow this fixed the issue of the chunks being separate, really not sure how. I did used ChatGPT to help figure out how to put the color in so maybe it somehow fixed it.
 ![PG 20](https://github.com/user-attachments/assets/1d289b6b-dabc-4a19-ab89-c0bce6940100)
 ![PG 20-1](https://github.com/user-attachments/assets/84de8163-ab42-4b54-b39f-dc1ce5ff1c1a)
 
