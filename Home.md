@@ -142,3 +142,5 @@ High object spawn
 
 * Last touch is adding flowers to the grass layer to stop it from looking so empty, this just used the same code from the ore placement. The main difference was changing the size of the cube which could be done as a Vector3 variable to hold the size.
 ![PG 21-3](https://github.com/user-attachments/assets/111b3912-ef8c-4405-8403-3c3c0c200640)
+
+![PG 22](https://github.com/user-attachments/assets/164771c5-54a7-45ec-9b6d-9aea7c27b916)
