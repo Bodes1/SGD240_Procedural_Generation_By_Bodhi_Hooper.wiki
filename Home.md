@@ -136,3 +136,6 @@ High object spawn
 
 * In the stone layer I added ore such as coal and iron (pretty much copying Minecraft) to spawn with it more likely it being iron. However some of the ore blocks either float in the air or inside each other causing clipping
 ![PG 21-1](https://github.com/user-attachments/assets/8eae982f-dbb0-4ecc-9f02-0055b4e2dbe8)
+
+* To stop the floating and overlapping I added a HashSet for Vector3, specifically the stone so the ore wont spawn inside (may change if i want the world to be mineable). In the ore cluster placement i added a check to see if an ore has already spawn there to stop them from doubling or tripling up.
+![PG 21-2](https://github.com/user-attachments/assets/00761d07-c7d7-4f78-b5c3-1b6d9c3b079b)
