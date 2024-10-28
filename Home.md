@@ -128,3 +128,8 @@ High object spawn
 * Also somehow this fixed the issue of the chunks being separate, really not sure how.
 ![PG 20](https://github.com/user-attachments/assets/1d289b6b-dabc-4a19-ab89-c0bce6940100)
 ![PG 20-1](https://github.com/user-attachments/assets/84de8163-ab42-4b54-b39f-dc1ce5ff1c1a)
+
+## Run 14
+* Now that the world generation is more or less how I wanted, Im going to now try and add for object to the world besides trees.
+* Also made it so the trees have random height.
+![PG 21](https://github.com/user-attachments/assets/07741fb8-98f9-49ad-b985-0788eccdd0d6)
