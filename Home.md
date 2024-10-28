@@ -133,3 +133,6 @@ High object spawn
 * Now that the world generation is more or less how I wanted, Im going to now try and add for object to the world besides trees.
 * Also made it so the trees have random height.
 ![PG 21](https://github.com/user-attachments/assets/07741fb8-98f9-49ad-b985-0788eccdd0d6)
+
+* In the stone layer I added ore such as coal and iron (pretty much copying Minecraft) to spawn with it more likely it being iron. However some of the ore blocks either float in the air or inside each other causing clipping
+![PG 21-1](https://github.com/user-attachments/assets/8eae982f-dbb0-4ecc-9f02-0055b4e2dbe8)
