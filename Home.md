@@ -139,3 +139,6 @@ High object spawn
 
 * To stop the floating and overlapping I added a HashSet for Vector3, specifically the stone so the ore wont spawn inside (may change if i want the world to be mineable). In the ore cluster placement i added a check to see if an ore has already spawn there to stop them from doubling or tripling up.
 ![PG 21-2](https://github.com/user-attachments/assets/00761d07-c7d7-4f78-b5c3-1b6d9c3b079b)
+
+* Last touch is adding flowers to the grass layer to stop it from looking so empty, this just used the same code from the ore placement. The main difference was changing the size of the cube which could be done as a Vector3 variable to hold the size.
+![PG 21-3](https://github.com/user-attachments/assets/111b3912-ef8c-4405-8403-3c3c0c200640)
